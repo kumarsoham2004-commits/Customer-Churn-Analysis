@@ -36,7 +36,7 @@ This project analyzes telecom customer churn behavior to identify factors contri
 ---
 
 ## Dashboard Preview
-![Tableau Dashboard]()
+![Tableau Dashboard](https://github.com/kumarsoham2004-commits/Customer-Churn-Analysis/blob/62bd92ec993850e9a6df364866fe6f5cfbf1b865/Customer_Churn_Analysis%20Dashboard.jpeg)
 
 
 
